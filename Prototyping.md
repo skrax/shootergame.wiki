@@ -146,7 +146,7 @@ Essentially, two files are used to hotload the game code:
 - **DllName**: The file to overwrite, when building
 - **DllNameLoaded**: The file to load into the game (unable to write to, while loaded)
 
-Once a fresh copy of the game code Dll is required, **DLLName** is renamed to **DllNameLoaded**.  
+Once a fresh copy of the game code is required, **DLLName** is renamed to **DllNameLoaded**.  
 Continuing on, the exported functions are loaded:
 ```C++
 static std::pair<UpdateF, SetRuntimeF> LoadLibF(void* handle) {
