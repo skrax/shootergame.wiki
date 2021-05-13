@@ -1,9 +1,9 @@
 # Prototyping Games with C/C++
 ## Reloading Game Code at Runtime
-To increase productivity, a game developer is longing for making changes to the game and quickly observe the results.
-Modern game engines allow you to do just that inside the editor window or deploy scripting languages to do the job
+To increase productivity, a game developer is longing for making changes to the game and quickly observe the results.  
+Modern game engines allow you to do just that, inside the editor window or deploy scripting languages to do the job
 
-In this chapter you will learn, how to inject newly built game code into your already running game, without any of the above.
+In this chapter you will learn how to inject newly built game code into your already running game, without any of the above.
 
 **Note:** Most of the code is omitted and only the important bits are shown. You may apply these steps to your game, as you see fit.
 ### Setup
