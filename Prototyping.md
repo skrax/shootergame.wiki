@@ -150,6 +150,9 @@ Essentially, two files are used to hotload the game code:
 Once a fresh copy of the game code is required, **DLLName** is renamed to **DllNameLoaded**.  
 Continuing on, the exported functions are loaded:
 ```C++
+using UpdateF = void (*)();
+using SetRuntimeF = void (*)(Runtime*);
+
 static std::pair<UpdateF, SetRuntimeF> LoadLibF(void* handle) {
   auto Update = (UpdateF)SDL_LoadFunction(handle, UpdateFName);
   auto SetRuntime = (SetRuntimeF)SDL_LoadFunction(handle, SetRuntimeFName);
