@@ -5,7 +5,8 @@ Modern game engines allow you to do just that, inside the editor window or deplo
 
 In this chapter you will learn how to inject newly built game code into your already running game, without any of the above.
 
-**Note:** Most of the code is omitted and only the important bits are shown. You may apply these steps to your game, as you see fit.
+**Note:**  
+ Most of the code is omitted and only the important bits are shown. You may apply these steps to your game, as you see fit.
 ### Setup
 For this purpose, a simple CMake configuration is required.  
 You may choose any build system you like, however you will have to reproduce some of the steps explained.  
