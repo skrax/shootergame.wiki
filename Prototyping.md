@@ -32,7 +32,7 @@ target_compile_features(Shooter PRIVATE cxx_std_20)
 ```
 
 ### Detecting when the game code is recompiled
-To achieve this feat, we are creating a script which will write the current time to a file called **.ts_comp**.
+To achieve this feat, we are creating a script to write the current time to a file called **.ts_comp**.
 ```cmake
 # File: cmake/compilation_timestamp.cmake
 
